@@ -1,0 +1,11 @@
+Fourier expansion and covariance at m=1..4 OK; binary phases fail at 111
+96 complex singular strips: both boundaries at three heights and midpoint OK
+134 branches across 15 channels; matrix vs direct contractions, endpoint, sums and (1) OK
+Uniform XOR target: saturation of (2) and generalized (4) by identity
+A product output attains 4/9, ruling out replacing sqrt(1/3) by 1/3 for flat rank-one links.
+440 type triples; 65 direct information tails OK
+h=0.918295834054, reduced REE=0.251629167388, ceiling=1.892789260714
+Both envelopes at 1003 budgets: upper contact=0.523719014286, lower slack=0.037207688817
+n=1, m=2: F <= 0.942809041582
+n=8, m=16: F <= 0.624295076970
+n=64, m=128: F <= 0.023073808382
